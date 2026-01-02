@@ -4,6 +4,8 @@ I was able to:
 * Push software through the serial port (shared through VM), and do log monitoring with the ESP-IDF Monitor.
 * Connect the device to my wifi through the ESP Rainmaker app on my Pixel.
 * Turn the switch on and off with the ESP Rainmaker app (which sent messages through the cloud).
+![RmBlinkDemo](https://github.com/user-attachments/assets/468c6aa1-a1b2-4f30-b7ad-838609e1b12e)
+
 * Rebuild the software with a simple log addition, upload the binary, and push it to the device via an OTA Firmware update.  
 ![Screenshot 2026-01-02 121512](https://github.com/user-attachments/assets/d549f0d2-84cd-443e-b485-eee1d71b8e28)
 
